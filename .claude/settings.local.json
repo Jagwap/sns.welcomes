@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(textutil -convert txt \"Proposal Form.doc\" -output proposal.txt)",
+      "Skill(frontend-design)",
+      "Bash(open -a \"Google Chrome\" index.html)",
+      "Bash(open -a \"Safari\" index.html)",
+      "Bash(python3 /Users/antot_12/My/sns/create-favicon.py)",
+      "Bash(pkill -f \"python3 -m http.server 8080\")",
+      "Bash(python3 -m http.server 8080)"
+    ]
+  }
+}
